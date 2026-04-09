@@ -1,6 +1,7 @@
 export function createClienteDTO(data) {
   /*
   Trata-se de uma função e não uma Classe 
+  tem como parâmentro a body da requisição
   */
 
   const { nome, email, idade } = data;
